@@ -1,7 +1,8 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--5560--554X-green?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5560-554X)
 
+*BARNEY-DINOSAUR** is a ✨ _special_ ✨ repository because its `README.md`  on profile of **ERIK-LEITE** human to describe a profile with linked e-mail <a href="mailto:12526118413@ulife.com.br" target="_blank">12526118413@ulife.com.br</a>.
 <!--
-**BARNEY-DINOSAUR/BARNEY-DINOSAUR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 Here are some ideas to get you started:
 
