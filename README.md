@@ -1,4 +1,4 @@
-## Hi there 👋
+[![ORCID](https://img.shields.io/badge/ORCID-0000-0000-0000-0000-green?logo=orcid&logoColor=white)](https://orcid.org/SEU-ID-ORCID)
 
 <!--
 **BARNEY-DINOSAUR/BARNEY-DINOSAUR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
