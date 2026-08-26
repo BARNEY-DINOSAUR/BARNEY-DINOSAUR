@@ -1,0 +1,10 @@
+{
+  "name": "projects",
+  "private":"true",
+  "version": "0.1.1",
+  "description": "\"global repo for projects in typescrip and javascrip programming languaje to code\"",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
