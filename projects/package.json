@@ -5,6 +5,11 @@
   "description": "\"global repo for projects in typescrip and javascrip programming languaje to code\"",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start":"./index.js node",
+    "node":"node",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "A":"\"run\"",
+    "B":"\"start\"",
+    "ABC":"node ./index.js"
   }
 }
